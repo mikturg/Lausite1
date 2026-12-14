@@ -12,7 +12,7 @@ const TIKTOK_ACCOUNTS = [
     { handle: "@lauegauths2", url: "https://www.tiktok.com/@lauegauths2" },
 ];
 
-const WISHLIST_URL = "https://www.amazon.ca/hz/wishlist/ls/32UV5OZXTYEM9?ref_=wl_share";
+const WISHLIST_URL = "https://throne.com/lauegauths";
 
 // TikTok brand glyph (Simple Icons path) — lucide-react has no TikTok icon.
 function TikTokIcon() {

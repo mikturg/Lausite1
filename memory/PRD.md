@@ -261,6 +261,10 @@ Screenshots at 375/768/1366px after full intro: pills sit cleanly under the CTA,
 - Wishlist pill ~15% bigger: font 0.6 → 0.69rem (measured 11.04px), Gift icon 13 → 15px, padding vertical 0.5 → 0.58rem, gap 0.4 → 0.45rem, max-width 100vw-16px → 100vw-8px so the forced 2-line layout still holds at 375px
 - Verified at 375px + 1366px: pills byte-identical styles (computed background/color equal), zero chili in DOM, wishlist renders exactly 2 lines ([1,1] measured), decorations and everything else untouched
 
+## Implemented (December 2026, v46 — wishlist link swap)
+- WISHLIST_URL changed from the Amazon.ca list to https://throne.com/lauegauths (still target _blank); text, design and everything else untouched
+- Verified in the rendered page: href is exactly https://throne.com/lauegauths, opens in a new tab
+
 ## Backlog
 - P1: Custom OG image (absolute URL) once domain is final
 - P2: Optional analytics events on CTA taps
